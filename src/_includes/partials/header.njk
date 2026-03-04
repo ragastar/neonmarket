@@ -1,0 +1,65 @@
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+    <div class="header__top">
+        <div class="container header__top-inner">
+            <a href="/" class="header__logo">
+                <img src="/img/logo.svg" alt="{{ site.name }}" width="80">
+            </a>
+            <div class="header__contacts">
+                <a href="#" class="header__contact-item">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1C4.7 1 2 3.7 2 7c0 4.5 6 8 6 8s6-3.5 6-8c0-3.3-2.7-6-6-6zm0 8.2c-1.2 0-2.2-1-2.2-2.2S6.8 4.8 8 4.8s2.2 1 2.2 2.2S9.2 9.2 8 9.2z" fill="#8089A1"/></svg>
+                    <span>{{ site.address }}</span>
+                </a>
+                <a href="tel:{{ site.phoneRaw }}" class="header__contact-item">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 11.4l-3-1.3c-.3-.1-.6 0-.8.2l-1.2 1.5c-.2.2-.5.3-.8.1C6.5 11 5 9.5 4.1 7.8c-.2-.3-.1-.6.1-.8l1.5-1.2c.2-.2.3-.5.2-.8L4.6 2c-.1-.3-.4-.5-.7-.4L2 2C1.4 2.1 1 2.6 1 3.2 1.3 7.5 3 10.5 5.3 12.7c2.2 2.3 5.2 4 9.5 4.3.6 0 1.1-.4 1.2-1l.4-1.9c.1-.3-.1-.6-.4-.7z" fill="#8089A1"/></svg>
+                    <span>{{ site.phone }}</span>
+                </a>
+                <a href="mailto:{{ site.email }}" class="header__contact-item">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 3H2c-.6 0-1 .4-1 1v8c0 .6.4 1 1 1h12c.6 0 1-.4 1-1V4c0-.6-.4-1-1-1zm0 2l-6 3.5L2 5V4l6 3.5L14 4v1z" fill="#8089A1"/></svg>
+                    <span>{{ site.email }}</span>
+                </a>
+            </div>
+            <div class="header__socials">
+                <a href="{{ site.socials.whatsapp }}" target="_blank" class="header__social" aria-label="WhatsApp">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="#8089A1"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18c-1.66 0-3.203-.508-4.484-1.375l-.32-.192-2.872.852.852-2.872-.192-.32A7.963 7.963 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z" fill="#8089A1"/></svg>
+                </a>
+                <a href="{{ site.socials.telegramDirect }}" target="_blank" class="header__social" aria-label="Telegram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z" fill="#8089A1"/></svg>
+                </a>
+                <a href="#" class="header__cart" aria-label="Корзина">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.8l.1-.2 1.3-2.3h7.8c.8 0 1.4-.4 1.7-1l3.9-7-1.7-1-3.9 7H8.5L4.3 2H1v2h2l3.6 7.6-1.4 2.5c-.7 1.3.2 2.9 1.7 2.9h12v-2H7.4c-.1 0-.2-.1-.2-.2z" fill="#8089A1"/></svg>
+                    <span class="header__cart-count">0</span>
+                </a>
+            </div>
+            <button class="header__burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+    <nav class="header__nav" id="mainNav">
+        <div class="container">
+            <ul class="nav__list">
+                {% for item in navigation.main %}
+                {% if item.children %}
+                <li class="nav__item nav__item--dropdown">
+                    <a href="{{ item.url }}" class="nav__link">{{ item.label }}</a>
+                    <div class="mega-menu{% if item.children.length <= 3 %} mega-menu--small{% endif %}">
+                        <div class="mega-menu__inner">
+                            {% for col in item.children %}
+                            <div class="mega-menu__col">
+                                {% for link in col %}
+                                <a href="{{ link.url }}" class="mega-menu__link">{{ link.label }}</a>
+                                {% endfor %}
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </li>
+                {% else %}
+                <li class="nav__item"><a href="{{ item.url }}" class="nav__link">{{ item.label }}</a></li>
+                {% endif %}
+                {% endfor %}
+            </ul>
+        </div>
+    </nav>
+</header>

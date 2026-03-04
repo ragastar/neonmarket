@@ -1,0 +1,114 @@
+{
+  "main": [
+    { "label": "Магазин", "url": "/neon-market" },
+    { "label": "Конструктор", "url": "/custom" },
+    { "label": "Кейсы", "url": "/keysi" },
+    { "label": "Мастер-классы", "url": "/academy" },
+    {
+      "label": "Виды изделий",
+      "url": "#",
+      "children": [
+        [
+          { "label": "Гибкий неон", "url": "/neon_flex" },
+          { "label": "Стеклянный неон", "url": "/neon_glass" },
+          { "label": "Лайтбокс", "url": "/lightbox" },
+          { "label": "Эффект бесконечность", "url": "/8neon" }
+        ],
+        [
+          { "label": "Неоновые картины", "url": "/kartiny-s-neonom" },
+          { "label": "Ксенон", "url": "/xenon" },
+          { "label": "Изделия из мха", "url": "/neon_grass" },
+          { "label": "Объемные буквы", "url": "/3d_letters" }
+        ],
+        [
+          { "label": "Неоновые статуи", "url": "/neon_statui" },
+          { "label": "Неоновые инсталляции", "url": "/instalation" },
+          { "label": "Неоновые люстры", "url": "/neonilluminator" },
+          { "label": "Вывеска на стену", "url": "/nasteny" }
+        ],
+        [
+          { "label": "Для бизнеса", "url": "/neon-dlya-biznesa" },
+          { "label": "Для мероприятий", "url": "/event" },
+          { "label": "Тематические коллекции", "url": "/collections" },
+          { "label": "Светильник на стол", "url": "/stand" }
+        ]
+      ]
+    },
+    {
+      "label": "Услуги",
+      "url": "#",
+      "children": [
+        [
+          { "label": "Создаём дизайн", "url": "/design" },
+          { "label": "Аренда вывесок", "url": "/rent" },
+          { "label": "Монтаж вывески", "url": "/montazh" }
+        ],
+        [
+          { "label": "Замер", "url": "/zamer" },
+          { "label": "Экскурсия по производству", "url": "/ekskursia" },
+          { "label": "Подарочный сертификат", "url": "/neon_v_podarok" }
+        ],
+        [
+          { "label": "Подарочная упаковка", "url": "/upakovka" },
+          { "label": "Мастер-классы", "url": "/academy" },
+          { "label": "Курс мастер-классов", "url": "/academy/gypsy" }
+        ]
+      ]
+    },
+    {
+      "label": "Инфо",
+      "url": "#",
+      "children": [
+        [
+          { "label": "Контакты", "url": "/where" },
+          { "label": "Оплата", "url": "/oplata" },
+          { "label": "Доставка", "url": "/delivery" },
+          { "label": "Гибкий v/s стеклянный неон", "url": "/ledvsglass" }
+        ],
+        [
+          { "label": "FAQ", "url": "/faq" },
+          { "label": "Карьера в компании", "url": "/career" },
+          { "label": "Пресс-центр", "url": "/press_book" },
+          { "label": "База знаний", "url": "/baza_znaniy" }
+        ]
+      ]
+    },
+    { "label": "О компании", "url": "/team" }
+  ],
+  "footer": {
+    "clients": [
+      { "label": "Магазин", "url": "/neon-market" },
+      { "label": "Конструктор", "url": "/custom" },
+      { "label": "Кейсы", "url": "/keysi" },
+      { "label": "Мастер-классы", "url": "/academy" }
+    ],
+    "services": [
+      { "label": "Создаем дизайн", "url": "/design" },
+      { "label": "Аренда вывески", "url": "/rent" },
+      { "label": "Монтаж вывески", "url": "/montazh" },
+      { "label": "Замер", "url": "/zamer" },
+      { "label": "Экскурсия", "url": "/ekskursia" },
+      { "label": "Подарочный сертификат", "url": "/neon_v_podarok" }
+    ],
+    "info": [
+      { "label": "Контакты", "url": "/where" },
+      { "label": "Оплата", "url": "/oplata" },
+      { "label": "Доставка", "url": "/delivery" },
+      { "label": "Гибкий v/s стеклянный неон", "url": "/ledvsglass" },
+      { "label": "FAQ", "url": "/faq" },
+      { "label": "Карьера", "url": "/career" }
+    ],
+    "partners": [
+      { "label": "Блогерам", "url": "/blogeram" },
+      { "label": "Оптом", "url": "/opt" },
+      { "label": "Партнерская программа", "url": "/partners-program" },
+      { "label": "Дизайнерам", "url": "/dizayneram" }
+    ],
+    "about": [
+      { "label": "О нас", "url": "/team" },
+      { "label": "Контакты", "url": "/where" },
+      { "label": "Отзывы", "url": "/otzyvy" },
+      { "label": "Блог", "url": "/blog" }
+    ]
+  }
+}

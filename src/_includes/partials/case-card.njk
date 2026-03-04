@@ -1,0 +1,15 @@
+<div class="case-card">
+    <div class="case-card__img">
+        <img src="{{ item.heroImage or item.image }}" alt="{{ item.title }}" loading="lazy">
+    </div>
+    <div class="case-card__content">
+        <h3>{{ item.title }}</h3>
+        {% if item.client %}
+        <span class="case-card__client">{{ item.client }}</span>
+        {% endif %}
+        {% if item.category %}
+        <span class="case-card__category">{{ item.category }}</span>
+        {% endif %}
+        <a href="{{ item.url }}" class="btn btn--outline btn--sm">Открыть проект</a>
+    </div>
+</div>

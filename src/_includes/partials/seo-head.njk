@@ -1,0 +1,121 @@
+{# Canonical URL #}
+{% if canonical %}
+<link rel="canonical" href="{{ site.url }}{{ canonical }}">
+{% elif page.url %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% endif %}
+
+{# Open Graph #}
+<meta property="og:type" content="{{ ogType | default('website') }}">
+<meta property="og:title" content="{{ title | default('Неоновые вывески на заказ') }} | {{ site.name }}">
+<meta property="og:description" content="{{ description | default('Неоновые вывески на заказ за 48 часов. Производство в Москве. Бесплатный дизайн. Доставка по всей РФ.') }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | default('/') }}">
+{% if ogImage %}
+<meta property="og:image" content="{{ site.url }}{{ ogImage }}">
+{% else %}
+<meta property="og:image" content="{{ site.url }}/img/hero-neon-letter.png">
+{% endif %}
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="{{ site.name }}">
+
+{# Twitter Card #}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title | default('Неоновые вывески на заказ') }} | {{ site.name }}">
+<meta name="twitter:description" content="{{ description | default('Неоновые вывески на заказ за 48 часов. Производство в Москве.') }}">
+
+{# JSON-LD Organization (all pages) #}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{ site.name }}",
+  "url": "{{ site.url }}",
+  "logo": "{{ site.url }}/img/logo.svg",
+  "telephone": "{{ site.phone }}",
+  "email": "{{ site.email }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Башиловская д. 22",
+    "addressLocality": "Москва",
+    "addressCountry": "RU"
+  },
+  "sameAs": [
+    "{{ site.socials.vk }}",
+    "{{ site.socials.youtube }}",
+    "{{ site.socials.telegram }}"
+  ]
+}
+</script>
+
+{# JSON-LD BreadcrumbList #}
+{% if breadcrumbs %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "{{ site.url }}/"
+    }{% for crumb in breadcrumbs %},
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index + 1 }},
+      "name": "{{ crumb.label }}",
+      "item": "{{ site.url }}{{ crumb.url }}"
+    }{% endfor %}
+  ]
+}
+</script>
+{% endif %}
+
+{# JSON-LD Product (product pages) #}
+{% if schema == "product" and product %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "{{ product.name }}",
+  "description": "{{ product.description }}",
+  "sku": "{{ product.sku }}",
+  "image": "{{ site.url }}{{ product.image }}",
+  "offers": {
+    "@type": "Offer",
+    "price": "{{ product.price }}",
+    "priceCurrency": "RUB",
+    "availability": "https://schema.org/InStock",
+    "url": "{{ site.url }}{{ page.url }}"
+  },
+  "brand": {
+    "@type": "Brand",
+    "name": "{{ site.name }}"
+  }
+}
+</script>
+{% endif %}
+
+{# JSON-LD Article (blog posts) #}
+{% if schema == "article" and article %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "{{ article.title }}",
+  "datePublished": "{{ article.date }}",
+  "author": {
+    "@type": "Organization",
+    "name": "{{ site.name }}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "{{ site.name }}",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ site.url }}/img/logo.svg"
+    }
+  }
+}
+</script>
+{% endif %}

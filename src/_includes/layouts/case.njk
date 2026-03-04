@@ -1,0 +1,39 @@
+---
+layout: layouts/base.njk
+---
+{% include "partials/breadcrumbs.njk" %}
+
+<section class="case-page">
+    <div class="container">
+        {% if case.heroImage %}
+        <div class="case-page__hero">
+            <img src="{{ case.heroImage }}" alt="{{ case.title }}" loading="lazy">
+        </div>
+        {% endif %}
+        <div class="case-page__header">
+            <h1>{{ case.title }}</h1>
+            {% if case.client %}
+            <div class="case-page__meta">
+                <span class="case-page__client">{{ case.client }}</span>
+                {% if case.category %}
+                <span class="case-page__category">{{ case.category }}</span>
+                {% endif %}
+            </div>
+            {% endif %}
+        </div>
+        <div class="case-page__content">
+            {{ content | safe }}
+        </div>
+        {% if case.gallery %}
+        <div class="case-page__gallery">
+            {% for img in case.gallery %}
+            <div class="case-page__gallery-item">
+                <img src="{{ img }}" alt="{{ case.title }}" loading="lazy">
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+{% include "partials/cta-form.njk" %}

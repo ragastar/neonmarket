@@ -1,0 +1,27 @@
+{
+  "name": "Neon Boutique",
+  "url": "https://neon.boutique",
+  "phone": "+7 (499) 647-69-06",
+  "phoneRaw": "+74996476906",
+  "email": "hello@neon.boutique",
+  "address": "г. Москва, ул. Башиловская д. 22",
+  "metro": "м. Дмитровская",
+  "workHours": "ПН-ПТ / 10:00 - 19:00",
+  "legal": {
+    "name": "ИП Левин Михаил Александрович",
+    "ogrnip": "316774600382481",
+    "inn": "772274003219",
+    "declarationUrl": "https://drive.google.com/file/d/1IX4p9WhCiUFLrgOh0aeiRWXuHGR72Qpz/view"
+  },
+  "socials": {
+    "vk": "https://vk.com/neonboutique",
+    "youtube": "https://www.youtube.com/@MichaLevinNeon",
+    "telegram": "https://t.me/neonboutique",
+    "whatsapp": "https://wa.me/74996476906",
+    "telegramDirect": "https://t.me/+79060513146"
+  },
+  "analytics": {
+    "metrikaId": "40900814",
+    "roistatProject": "a0ebe4e3a6c2b4820638bada496a2198"
+  }
+}

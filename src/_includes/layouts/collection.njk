@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+---
+{% include "partials/breadcrumbs.njk" %}
+
+<section class="collection-page">
+    <div class="container">
+        <h1 class="section-title">{{ title }}</h1>
+        {% if subtitle %}
+        <p class="section-subtitle">{{ subtitle }}</p>
+        {% endif %}
+
+        {% if content | trim %}
+        <div class="collection-page__description">
+            {{ content | safe }}
+        </div>
+        {% endif %}
+
+        <div class="catalog__grid">
+            {% for item in products %}
+            {% include "partials/product-card.njk" %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+{% include "partials/cta-form.njk" %}

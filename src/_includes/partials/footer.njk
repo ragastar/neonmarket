@@ -1,0 +1,81 @@
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="footer">
+    <div class="container">
+        <div class="footer__top">
+            <div class="footer__logo">
+                <img src="/img/logo-footer.svg" alt="{{ site.name }}" width="120">
+            </div>
+            <div class="footer__columns">
+                <div class="footer__col">
+                    <h4>Клиентам</h4>
+                    <ul>
+                        {% for link in navigation.footer.clients %}
+                        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Услуги</h4>
+                    <ul>
+                        {% for link in navigation.footer.services %}
+                        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Инфо</h4>
+                    <ul>
+                        {% for link in navigation.footer.info %}
+                        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>Партнёрам</h4>
+                    <ul>
+                        {% for link in navigation.footer.partners %}
+                        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4>О компании</h4>
+                    <ul>
+                        {% for link in navigation.footer.about %}
+                        <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer__middle">
+            <div class="footer__legal">
+                <p>{{ site.legal.name }}</p>
+                <p>ОГРНИП {{ site.legal.ogrnip }}</p>
+                <p>ИНН {{ site.legal.inn }}</p>
+                <a href="{{ site.legal.declarationUrl }}" target="_blank">Декларации о соответствии</a>
+            </div>
+            <div class="footer__contact-info">
+                <p>Производство и офис:</p>
+                <p>{{ site.metro }} {{ site.address }}</p>
+                <p>Время работы: {{ site.workHours }}</p>
+                <p>Телефон: <a href="tel:{{ site.phoneRaw }}">{{ site.phone }}</a></p>
+                <p>Почта: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+            </div>
+            <div class="footer__form">
+                <h4>Оставьте номер</h4>
+                <form class="form form--inline" id="footerForm">
+                    <input type="tel" name="phone" placeholder="Телефон" class="form__input" required>
+                    <button type="submit" class="btn btn--primary">Отправить</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="footer__links">
+                <a href="/privacy">Политика конфиденциальности</a>
+                <a href="/offeragreement">Публичная оферта</a>
+            </div>
+            <p class="footer__copy">2016 - {% year %} &copy; Neon.Boutique &mdash; Изготовление неоновых вывесок в Москве</p>
+        </div>
+    </div>
+</footer>

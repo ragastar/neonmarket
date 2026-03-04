@@ -1,0 +1,31 @@
+---
+layout: layouts/base.njk
+---
+{% include "partials/breadcrumbs.njk" %}
+
+<section class="listing-page">
+    <div class="container">
+        <h1 class="section-title">{{ title }}</h1>
+        {% if subtitle %}
+        <p class="section-subtitle">{{ subtitle }}</p>
+        {% endif %}
+
+        <div class="listing-grid">
+            {{ content | safe }}
+        </div>
+
+        {% if pagination %}
+        <nav class="pagination" aria-label="Навигация по страницам">
+            {% if pagination.href.previous %}
+            <a href="{{ pagination.href.previous }}" class="pagination__link pagination__link--prev">← Назад</a>
+            {% endif %}
+            <span class="pagination__info">Страница {{ pagination.pageNumber + 1 }} из {{ pagination.pages.length }}</span>
+            {% if pagination.href.next %}
+            <a href="{{ pagination.href.next }}" class="pagination__link pagination__link--next">Далее →</a>
+            {% endif %}
+        </nav>
+        {% endif %}
+    </div>
+</section>
+
+{% include "partials/cta-form.njk" %}

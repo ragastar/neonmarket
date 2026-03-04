@@ -1,0 +1,17 @@
+node_modules/
+_site/
+data/raw/
+data/html/
+data/seo/
+data/export-progress.json
+data/image-progress.json
+.env
+.DS_Store
+Thumbs.db
+*.log
+
+# Old pre-Eleventy files (kept locally for reference)
+/index.html
+/css/
+/js/
+/img/

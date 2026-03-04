@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+---
+{% include "partials/breadcrumbs.njk" %}
+
+{% if heroImage %}
+<section class="page-hero">
+    <div class="container">
+        <img src="{{ heroImage }}" alt="{{ title }}" loading="lazy">
+    </div>
+</section>
+{% endif %}
+
+<section class="page-content">
+    <div class="container">
+        {% if title and showTitle !== false %}
+        <h1 class="section-title">{{ title }}</h1>
+        {% endif %}
+        {{ content | safe }}
+    </div>
+</section>
+
+{% if showCta !== false %}
+{% include "partials/cta-form.njk" %}
+{% endif %}

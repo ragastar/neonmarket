@@ -1,0 +1,18 @@
+<!-- ===== CTA FORM ===== -->
+<section class="cta-form" id="cta-form">
+    <div class="container cta-form__inner">
+        <div class="cta-form__image">
+            <img src="/img/cta-phone.png" alt="Чат" loading="lazy">
+        </div>
+        <div class="cta-form__content">
+            <h2>{{ ctaTitle | default("Не знаете, что выбрать?") }}</h2>
+            <p>{{ ctaText | default("Оставьте заявку и мы поможем подобрать идеальную вывеску для вас") }}</p>
+            <form class="form" id="ctaForm">
+                <input type="text" name="name" placeholder="Ваше имя" class="form__input" required>
+                <input type="tel" name="phone" placeholder="Телефон" class="form__input" required>
+                <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+                <p class="form__privacy">Нажимая кнопку, вы соглашаетесь с <a href="/privacy">политикой конфиденциальности</a></p>
+            </form>
+        </div>
+    </div>
+</section>

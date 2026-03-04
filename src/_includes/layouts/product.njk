@@ -1,0 +1,84 @@
+---
+layout: layouts/base.njk
+schema: product
+---
+{% include "partials/breadcrumbs.njk" %}
+
+<section class="product-page">
+    <div class="container">
+        <div class="product-page__grid">
+            <div class="product-page__gallery">
+                {% if product.images %}
+                <div class="product-gallery" id="productGallery">
+                    <div class="product-gallery__main">
+                        <img src="{{ product.images[0] }}" alt="{{ product.name }}" id="galleryMain">
+                    </div>
+                    {% if product.images.length > 1 %}
+                    <div class="product-gallery__thumbs">
+                        {% for img in product.images %}
+                        <button class="product-gallery__thumb{% if loop.first %} active{% endif %}" data-src="{{ img }}">
+                            <img src="{{ img }}" alt="{{ product.name }}" loading="lazy">
+                        </button>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+                {% elif product.image %}
+                <img src="{{ product.image }}" alt="{{ product.name }}">
+                {% endif %}
+            </div>
+            <div class="product-page__info">
+                <h1>{{ product.name }}</h1>
+                {% if product.sku %}
+                <span class="catalog__sku">Артикул: {{ product.sku }}</span>
+                {% endif %}
+                <div class="catalog__prices">
+                    <span class="catalog__price-new">{{ product.price | formatPrice }}</span>
+                    {% if product.oldPrice %}
+                    <span class="catalog__price-old">{{ product.oldPrice | formatPrice }}</span>
+                    {% endif %}
+                </div>
+                {% if product.description %}
+                <div class="product-page__description">
+                    {{ product.description | safe }}
+                </div>
+                {% endif %}
+                {% if product.specs %}
+                <div class="product-page__specs">
+                    <h3>Характеристики</h3>
+                    <table class="specs-table">
+                        {% for spec in product.specs %}
+                        <tr>
+                            <td>{{ spec.label }}</td>
+                            <td>{{ spec.value }}</td>
+                        </tr>
+                        {% endfor %}
+                    </table>
+                </div>
+                {% endif %}
+                <button class="btn btn--gradient btn--full js-add-to-cart"
+                        data-id="{{ product.sku }}"
+                        data-name="{{ product.name }}"
+                        data-price="{{ product.price }}"
+                        data-image="{{ product.image or product.images[0] }}">
+                    В корзину
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% if relatedProducts %}
+<section class="related-products">
+    <div class="container">
+        <h2 class="section-title">Похожие товары</h2>
+        <div class="catalog__grid">
+            {% for item in relatedProducts %}
+            {% include "partials/product-card.njk" %}
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+
+{% include "partials/cta-form.njk" %}

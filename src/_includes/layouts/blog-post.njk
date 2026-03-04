@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+schema: article
+ogType: article
+---
+{% include "partials/breadcrumbs.njk" %}
+
+<article class="blog-post">
+    <div class="container">
+        {% if article.featuredImage %}
+        <div class="blog-post__hero">
+            <img src="{{ article.featuredImage }}" alt="{{ article.title }}" loading="lazy">
+        </div>
+        {% endif %}
+        <div class="blog-post__header">
+            <h1>{{ article.title }}</h1>
+            {% if article.date %}
+            <time class="blog-post__date" datetime="{{ article.date }}">{{ article.dateFormatted }}</time>
+            {% endif %}
+        </div>
+        <div class="blog-post__content">
+            {{ content | safe }}
+        </div>
+    </div>
+</article>
+
+{% include "partials/cta-form.njk" %}

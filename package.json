@@ -1,0 +1,21 @@
+{
+  "name": "neonmarket",
+  "version": "1.0.0",
+  "description": "Neon Boutique — неоновые вывески на заказ",
+  "scripts": {
+    "dev": "npx @11ty/eleventy --serve",
+    "build": "npx @11ty/eleventy",
+    "build:prod": "NODE_ENV=production npx @11ty/eleventy",
+    "export:tilda": "node scripts/export-tilda.js",
+    "export:images": "node scripts/download-images.js",
+    "export:seo": "node scripts/extract-seo.js",
+    "export:data": "node scripts/generate-data.js"
+  },
+  "keywords": ["neon", "boutique", "signage"],
+  "author": "ragastar",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
